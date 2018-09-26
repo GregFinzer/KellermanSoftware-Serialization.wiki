@@ -8,7 +8,7 @@ Binary serialization, encryption, and compression library.
 ## [Encryption](https://github.com/GregFinzer/KellermanSoftware-Serialization/wiki/Encryption)
 
  # Installation
-[![NuGet](http://img.shields.io/nuget/v/KellermanSoftware.Serialization)](https://www.nuget.org/packages/KellermanSoftware.Serialization)
+[![NuGet](http://img.shields.io/nuget/v/KellermanSoftware.Serialization.svg)](https://www.nuget.org/packages/KellermanSoftware.Serialization)
 
 https://www.nuget.org/packages/KellermanSoftware.Serialization
 
